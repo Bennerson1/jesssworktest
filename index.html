@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eumesmajess_ • Apoiadores</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-badge">EUMESMAJESS_</div>
+      <div class="subtitle">Apoiadores • Twitch • Kick</div>
+    </div>
+    <nav class="top-actions">
+      <button class="btn ghost" id="copy-nick">Copiar nick</button>
+      <button class="btn" id="whatsapp-join">Entrar no WhatsApp</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <aside class="profile">
+      <div class="profile-card">
+        <div class="avatar-wrap">
+          <!-- foto enviada pelo usuário -->
+          <img id="user-photo" src="jess.jfif" alt="@Eumesmajess_" class="avatar-image" />
+        </div>
+        <h1 class="nick">@Eumesmajess_</h1>
+        <p class="bio">Streamer • Game • Fortaleza — Bem-vindos ao clube de apoiadores!</p>
+
+        <div class="quick">
+          <button class="btn full" id="donate-btn">Apoiar (PIX)</button>
+          <button class="btn ghost full" id="copy-pix">Copiar PIX</button>
+        </div>
+
+        <div class="stats">
+          <div class="st"><span class="num" id="followers">860</span><span class="label">Seguidores</span></div>
+          <div class="st"><span class="num">+10</span><span class="label">Apoiadores</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <section class="levels">
+        <h2>Níveis de Apoio</h2>
+        <div class="level-grid">
+          <article class="level-card">
+            <h3>VIP • R$10</h3>
+            <p>Badge Kuromi, sala VIP e sorteios.</p>
+            <div class="level-actions">
+              <button class="btn" onclick="promptDonate('VIP • R$10')">Apoiar</button>
+            </div>
+          </article>
+
+          <article class="level-card">
+            <h3>PRO • R$25</h3>
+            <p>Sala privada, shoutout nas lives e sorteios mensais.</p>
+            <div class="level-actions">
+              <button class="btn" onclick="promptDonate('PRO • R$25')">Apoiar</button>
+            </div>
+          </article>
+
+          <article class="level-card">
+            <h3>LEGEND • R$50</h3>
+            <p>Overlay personalizado, prioridade em duo e agradecimento especial.</p>
+            <div class="level-actions">
+              <button class="btn" onclick="promptDonate('LEGEND • R$50')">Apoiar</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="supporters">
+        <h2>Time de Apoiadores — Kuromi Crew</h2>
+        <p class="muted">Clique no avatar para ver em destaque. Hover para efeito.</p>
+
+        <div class="support-grid" id="support-grid">
+          <!-- Avatares estilizados (SVG inline) -->
+          <figure class="support-item" data-name="Lulinha">
+            <svg class="support-avatar" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stop-color="#6b3fa0"/>
+                  <stop offset="1" stop-color="#ff66b2"/>
+                </linearGradient>
+              </defs>
+              <rect rx="20" width="120" height="120" fill="#111" />
+              <g transform="translate(10,10)" fill="#fff">
+                <circle cx="50" cy="40" r="24" fill="url(#g1)" />
+                <!-- stylized hair -->
+                <path d="M20 30 C40 10, 60 10, 80 30 C60 18, 40 18, 20 30Z" fill="#2b1b3a" opacity="0.9"/>
+                <!-- smile -->
+                <path d="M35 52 Q50 62 65 52" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+            <figcaption>Lulinha</figcaption>
+          </figure>
+
+          <figure class="support-item" data-name="Bolsomeme">
+            <svg class="support-avatar" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <rect rx="20" width="120" height="120" fill="#111" />
+              <circle cx="60" cy="45" r="26" fill="#ffd99e"/>
+              <rect x="30" y="70" width="60" height="16" rx="8" fill="url(#pinkGrad)"/>
+              <defs>
+                <linearGradient id="pinkGrad" x1="0" x2="1">
+                  <stop offset="0" stop-color="#ff66b2"/>
+                  <stop offset="1" stop-color="#6b3fa0"/>
+                </linearGradient>
+              </defs>
+              <path d="M40 34 Q60 18 80 34" fill="#2b2b2b" />
+              <circle cx="50" cy="44" r="4" fill="#111"/>
+              <circle cx="70" cy="44" r="4" fill="#111"/>
+            </svg>
+            <figcaption>Bolsomeme</figcaption>
+          </figure>
+
+          <figure class="support-item" data-name="Dogemão">
+            <svg class="support-avatar" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <rect rx="20" width="120" height="120" fill="#111" />
+              <circle cx="60" cy="52" r="28" fill="#f6b66f"/>
+              <circle cx="50" cy="48" r="4" fill="#111"/>
+              <circle cx="70" cy="48" r="4" fill="#111"/>
+              <path d="M45 62 Q60 74 75 62" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M28 36 Q35 20 52 28" fill="#2b1b3a" opacity="0.8"/>
+            </svg>
+            <figcaption>Dogemão</figcaption>
+          </figure>
+
+          <figure class="support-item" data-name="Monkeyz">
+            <svg class="support-avatar" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <rect rx="20" width="120" height="120" fill="#111" />
+              <circle cx="60" cy="50" r="28" fill="#b17a3c"/>
+              <circle cx="52" cy="46" r="4" fill="#111"/>
+              <circle cx="68" cy="46" r="4" fill="#111"/>
+              <path d="M48 62 Q60 72 72 62" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M84 36 Q72 24 60 36" fill="#2b1b3a" opacity="0.7"/>
+            </svg>
+            <figcaption>Monkeyz</figcaption>
+          </figure>
+        </div>
+
+        <div class="support-actions">
+          <button class="btn ghost" id="add-random">Adicionar apoiador (demo)</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- PIX modal -->
+  <div id="pix-modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h3>Doar via PIX</h3>
+      <p class="muted">Chave PIX:</p>
+      <div class="pix-box">
+        <input readonly id="pix-key" value="cbradesco.pix@gmail.com" />
+        <button class="btn" id="copy-pix-modal">Copiar</button>
+      </div>
+      <p class="muted small">Você pode colar a chave no seu app bancário ou escanear o QR (gerar QR opcional).</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div> • @Eumesmajess_ — <button class="btn ghost tiny" id="open-whatsapp-footer">Entrar no grupo</button></div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
